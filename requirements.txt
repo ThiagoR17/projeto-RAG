@@ -1,0 +1,18 @@
+fastapi
+uvicorn[standard]
+pydantic
+sentence-transformers
+faiss-cpu
+python-jose[cryptography]   # para JWT
+python-multipart
+python-dotenv
+pydantic-settings
+pdfplumber
+rank-bm25
+nltk
+tiktoken
+camelot-py[cv]
+opencv-python
+pytesseract
+Pillow
+scikit-learn

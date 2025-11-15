@@ -1,0 +1,14 @@
+Indicador,Meta Ano 1,Meta Ano 2,Comentários
+"Venda de
+resíduos /
+total de
+despesas
+(%)",">= 15
+(resultado >=
+15 e <= 15,75)",">= 15,75","Melhoria de 5% sobre a meta do ano anterior->
+aplicável para casos em que o resultado do ano
+anterior foi menor do que a meta do próximo ano."
+,">= 15
+(resultado= 16)",">= 16,16","Melhoria de 1% sobre o resultado do ano anterior-
+> aplicável para casos em que o resultado do ano
+anterior foi maior do que a meta do próximo ano."

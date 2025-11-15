@@ -1,0 +1,56 @@
+,Descrição do resíduo,"Unidade de
+medida","Tecnologia de
+processamento","Custo (BRL)
+SEM
+Rebocadores","Custo (BRL)
+COM
+Rebocadores","Gera Receita
+para BMW?","Valor da Receita
+(BRL)"
+#,EXEMPLO - VALORES APENAS PARA DEMOSTRAÇÃO DE PREENCHIMENTO,,,,,,
+1,Papelão Solto / não prensado,TON,RECICLAGEM,"R$ 414,80","R$ 492,86",SIM,"-R$ 150,00"
+2,Madeira,TON,RECICLAGEM,"R$ 400,97","R$ 476,43",SIM,"-R$ 4,00"
+3,Líquidos de lavagem e manutenção - Efluente Industrial Aquoso,TON,TRATAMENTO,"R$ 382,69","R$ 454,72",NÂO,R$ -
+4,Resíduo aquoso contendo tintas e vernizes,TON,TRATAMENTO,"R$ 683,99","R$ 812,72",NÂO,R$ -
+5,Sólidos Contaminados Coprocessáveis,TON,CO-PROCESSAMENTO,"R$ 1.347,25","R$ 1.600,79",NÂO,R$ -
+6,Plástico espuma,TON,RECICLAGEM,"R$ 331,84","R$ 394,29",SIM,"-R$ 300,00"
+7,Sucata metálica mista,TON,RECICLAGEM,"R$ 110,61","R$ 131,43",SIM,"-R$ 135,71"
+8,Lodo do tratamento biológico de efluentes,TON,TRATAMENTO,"R$ 911,13","R$ 1.082,60",NÂO,R$ -
+9,Resíduos Não contaminados (Co-processaveis),TON,CO-PROCESSAMENTO,"R$ 1.231,15","R$ 1.462,84",NÂO,R$ -
+10,Resíduos de Cola,TON,CO-PROCESSAMENTO,"R$ 1.074,95","R$ 1.277,25",NÂO,R$ -
+11,Resíduo orgânico,TON,COMPOSTAGEM,"R$ 677,83","R$ 805,39",NÂO,R$ -
+12,Lodo da Estação de Tratamento Físico-Química,TON,CO-PROCESSAMENTO,"R$ 688,96","R$ 818,62",NÂO,R$ -
+13,Plásticos de baixa qualidade,TON,CO-PROCESSAMENTO,"R$ 331,84","R$ 394,29",SIM,"-R$ 32,00"
+14,Resíduos de Borracha (EVA e outros),TON,RECICLAGEM,"R$ 1.917,95","R$ 2.278,89",NÂO,R$ -
+15,Resíduo orgânico,TON,COMPOSTAGEM,"R$ 677,83","R$ 805,39",NÂO,R$ -
+16,Resíduo sanitário aquoso - gradeamento ETE,TON,TRATAMENTO,"R$ 985,46","R$ 1.170,91",NÂO,R$ -
+17,Plástico misturado,TON,RECICLAGEM,"R$ 331,84","R$ 394,29",SIM,"-R$ 679,00"
+18,Borra de Tinta,TON,CO-PROCESSAMENTO,"R$ 678,25","R$ 805,89",NÂO,R$ -
+19,Tambores metálicos contaminados,TON,REUSO,"R$ 110,62","R$ 131,43",SIM,"-R$ 180,00"
+20,Embalagens IBCs,TON,REUSO,"R$ 110,62","R$ 131,43",SIM,"-R$ 160,00"
+21,Latas de Aerossóis Usadas,TON,RECICLAGEM,"R$ 3.013,51","R$ 3.580,62",NÂO,R$ -
+22,Borra de Verniz,TON,CO-PROCESSAMENTO,"R$ 678,25","R$ 805,89",NÂO,R$ -
+23,Bombonas plásticas contaminadas,TON,REUSO,"R$ 110,62","R$ 131,43",SIM,"-R$ 226,67"
+24,Resíduos de selante PVC,TON,RECICLAGEM,"R$ 2.185,39","R$ 2.596,66",NÂO,R$ -
+25,Químicos Diversos (Liquídos Inflamáveis),TON,CO-PROCESSAMENTO,"R$ 2.440,44","R$ 2.899,70",NÂO,R$ -
+26,Resíduos Nao Contaminados,TON,CO-PROCESSAMENTO,"R$ 495,13","R$ 588,31",NÂO,R$ -
+27,Óleo de cozinha usado,M³,RECICLAGEM,"R$ 0,12","R$ 0,14",SIM,"-R$ 10,00"
+28,Isopor (EPS) de embalagens,TON,RECICLAGEM,"R$ 331,84","R$ 394,29",SIM,"-R$ 260,00"
+29,Baterias Automotivas,TON,RECICLAGEM,"R$ 110,62","R$ 131,43",SIM,"-R$ 1.020,00"
+30,Cobre,TON,RECICLAGEM,"R$ 110,62","R$ 131,43",SIM,"-R$ 5.600,00"
+31,Lâmpadas fluorescentes e outras,UN.,RECICLAGEM,"R$ 2,17","R$ 2,58",NÂO,R$ -
+32,Lodo de fosfatização,TON,CO-PROCESSAMENTO,"R$ 742,51","R$ 882,24",NÂO,R$ -
+33,Resíduos Eletrônicos,TON,RECICLAGEM,"R$ 2.284,84","R$ 2.714,82",NÂO,R$ -
+34,Alumínio,TON,RECICLAGEM,"R$ 110,62","R$ 131,43",SIM,"-R$ 4.110,00"
+35,Resíduos de Tinta,TON,RECICLAGEM,"R$ 637,10","R$ 756,99",NÂO,R$ -
+36,Resíduos de Serviços de Saúde - Geral,TON,INCINERAÇÃO,"R$ 50.462,62","R$ 59.959,08",NÂO,R$ -
+37,Produtos Quimicos Vencidos ou fora de uso,TON,CO-PROCESSAMENTO,"R$ 33.673,80","R$ 40.010,81",NÂO,R$ -
+38,Pilhas e Baterias,TON,RECICLAGEM,"R$ 256.356,44","R$ 304.599,70",NÂO,R$ -
+39,Óleo usado,M³,RECICLAGEM,"R$ 0,12","R$ 0,14",SIM,"-R$ 220,00"
+40,Pneus Inservíveis de Automóveis,TON,RECICLAGEM,"R$ 1.309,30","R$ 1.555,69",NÂO,R$ -
+41,Resíduos de construção civil,TON,RECICLAGEM,R$ -,R$ -,NÂO,R$ -
+42,Solvente usado,M³,RECICLAGEM,"R$ 0,12","R$ 0,14",NÂO,R$ -
+43,Vidro –,TON,RECICLAGEM,"R$ 110,62","R$ 131,43",SIM,"-R$ 10,00"
+44,Documentos Confidenciais,TON,RECICLAGEM,"R$ 4.065,02","R$ 4.830,01",SIM,"-R$ 10,00"
+45,Peças de produção obsoletas,TON,CO-PROCESSAMENTO,"R$ 3.871,45","R$ 4.600,01",NÂO,R$ -
+46,Carrocerias,UN.,RECICLAGEM,"R$ 1.376,68","R$ 1.635,75",SIM,"-R$ 10,00"
